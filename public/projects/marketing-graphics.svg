@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#F2EFE8"/>
+  <rect x="70" y="70" width="920" height="860" fill="#101010"/>
+  <text x="140" y="220" fill="#FFD166" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="6">GROWTH / GUIDE 04</text>
+  <text x="140" y="430" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="135" font-weight="900">TURN</text>
+  <text x="140" y="560" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="135" font-weight="900">ATTENTION</text>
+  <text x="140" y="690" fill="#FFD166" font-family="Arial, sans-serif" font-size="135" font-weight="900">INTO ACTION.</text>
+  <rect x="1030" y="70" width="500" height="410" fill="#5A4FFF"/>
+  <circle cx="1280" cy="275" r="145" fill="#FFFFFF"/>
+  <rect x="1030" y="520" width="500" height="410" fill="#FF5C35"/>
+  <text x="1090" y="680" fill="#101010" font-family="Arial, sans-serif" font-size="54" font-weight="800">A+B</text>
+  <text x="1090" y="765" fill="#101010" font-family="Arial, sans-serif" font-size="54" font-weight="800">= IMPACT</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#EAE7DE"/>
+  <rect x="80" y="60" width="760" height="880" fill="#C7FF47"/>
+  <text x="140" y="220" fill="#101010" font-family="Arial, sans-serif" font-size="52" font-weight="800">LIVE / 08</text>
+  <text x="140" y="470" fill="#101010" font-family="Arial, sans-serif" font-size="170" font-weight="900">NEW</text>
+  <text x="140" y="620" fill="#101010" font-family="Arial, sans-serif" font-size="170" font-weight="900">SHAPE</text>
+  <text x="140" y="770" fill="#101010" font-family="Arial, sans-serif" font-size="170" font-weight="900">NOW.</text>
+  <rect x="930" y="60" width="590" height="880" fill="#101010"/>
+  <circle cx="1225" cy="380" r="190" fill="#FF5C35"/>
+  <rect x="1080" y="510" width="290" height="290" fill="#FFD166" transform="rotate(12 1225 655)"/>
+  <text x="990" y="865" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" letter-spacing="7">POSTER CONCEPT / SERIES 01</text>
+</svg>

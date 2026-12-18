@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#C9C4B8"/>
+  <rect x="130" y="80" width="1340" height="840" fill="#F7F5EE"/>
+  <line x1="800" y1="80" x2="800" y2="920" stroke="#101010" stroke-width="3"/>
+  <text x="190" y="190" fill="#101010" font-family="Georgia, serif" font-size="62" font-weight="700">THE SHAPE</text>
+  <text x="190" y="245" fill="#101010" font-family="Georgia, serif" font-size="62" font-weight="700">OF IDEAS</text>
+  <rect x="190" y="310" width="530" height="380" fill="#101010"/>
+  <circle cx="455" cy="500" r="135" fill="#FFD166"/>
+  <text x="190" y="765" fill="#555555" font-family="Arial, sans-serif" font-size="22" letter-spacing="4">JOURNAL  /  ISSUE 01</text>
+  <text x="860" y="190" fill="#101010" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5">01 / EDITORIAL</text>
+  <text x="860" y="330" fill="#101010" font-family="Georgia, serif" font-size="52">Clarity begins</text>
+  <text x="860" y="390" fill="#101010" font-family="Georgia, serif" font-size="52">with a good</text>
+  <text x="860" y="450" fill="#101010" font-family="Georgia, serif" font-size="52">point of view.</text>
+  <text x="860" y="620" fill="#555555" font-family="Arial, sans-serif" font-size="24">A self-initiated print and</text>
+  <text x="860" y="655" fill="#555555" font-family="Arial, sans-serif" font-size="24">editorial layout study.</text>
+</svg>

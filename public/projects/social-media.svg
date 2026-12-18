@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#D9D4CB"/>
+  <text x="100" y="120" fill="#101010" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="8">SOCIAL / CAMPAIGN SERIES</text>
+  <rect x="100" y="170" width="420" height="620" rx="24" fill="#101010"/>
+  <circle cx="310" cy="410" r="155" fill="#FFD166"/>
+  <text x="180" y="625" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="68" font-weight="800">MAKE</text>
+  <text x="180" y="700" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="68" font-weight="800">IT CLEAR.</text>
+  <rect x="590" y="170" width="420" height="620" rx="24" fill="#FFFFFF"/>
+  <text x="650" y="290" fill="#101010" font-family="Arial, sans-serif" font-size="34" font-weight="700">01—03</text>
+  <rect x="650" y="350" width="300" height="300" fill="#5A4FFF"/>
+  <path d="M650 650L950 350V650Z" fill="#FFD166"/>
+  <text x="650" y="735" fill="#101010" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">VISUAL NOTE</text>
+  <rect x="1080" y="170" width="420" height="620" rx="24" fill="#FFD166"/>
+  <text x="1140" y="300" fill="#101010" font-family="Arial, sans-serif" font-size="34" font-weight="700">COLOR</text>
+  <text x="1140" y="350" fill="#101010" font-family="Arial, sans-serif" font-size="34" font-weight="700">WITH PURPOSE.</text>
+  <rect x="1140" y="430" width="300" height="260" fill="#101010"/>
+  <circle cx="1290" cy="560" r="92" fill="#FFFFFF"/>
+  <text x="100" y="890" fill="#101010" font-family="Arial, sans-serif" font-size="20" letter-spacing="5">SELF-INITIATED SOCIAL DESIGN CONCEPT</text>
+</svg>

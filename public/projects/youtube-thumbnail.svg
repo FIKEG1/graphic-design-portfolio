@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#151515"/>
+  <rect x="70" y="70" width="1460" height="860" fill="#242424"/>
+  <circle cx="1180" cy="500" r="330" fill="#FF5C35"/>
+  <circle cx="1180" cy="500" r="210" fill="#101010"/>
+  <path d="M1060 500H1300M1180 380V620" stroke="#FFD166" stroke-width="38"/>
+  <text x="130" y="390" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="150" font-weight="900">DESIGN</text>
+  <text x="130" y="550" fill="#FFD166" font-family="Arial, sans-serif" font-size="150" font-weight="900">IN 60</text>
+  <text x="130" y="710" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="150" font-weight="900">SECONDS</text>
+  <rect x="130" y="770" width="520" height="72" fill="#FFFFFF"/>
+  <text x="155" y="818" fill="#101010" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="5">THUMBNAIL CONCEPT / 16:9</text>
+</svg>

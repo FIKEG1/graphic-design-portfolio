@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#101010"/>
+  <rect x="80" y="80" width="1440" height="840" fill="#1C1C1C" stroke="#383838"/>
+  <circle cx="510" cy="500" r="230" fill="#FFD166"/>
+  <circle cx="510" cy="500" r="150" fill="#101010"/>
+  <path d="M510 350L510 650M360 500H660" stroke="#FFD166" stroke-width="28"/>
+  <rect x="810" y="220" width="560" height="560" fill="#F4F1EA"/>
+  <text x="890" y="430" fill="#101010" font-family="Arial, sans-serif" font-size="92" font-weight="800">FORM</text>
+  <text x="890" y="520" fill="#101010" font-family="Arial, sans-serif" font-size="92" font-weight="800">STUDIO</text>
+  <line x1="890" y1="575" x2="1285" y2="575" stroke="#101010" stroke-width="4"/>
+  <text x="890" y="640" fill="#555555" font-family="Arial, sans-serif" font-size="26" letter-spacing="8">IDENTITY SYSTEM 01</text>
+  <text x="890" y="720" fill="#101010" font-family="Arial, sans-serif" font-size="20" letter-spacing="4">SELF-INITIATED CONCEPT</text>
+</svg>
